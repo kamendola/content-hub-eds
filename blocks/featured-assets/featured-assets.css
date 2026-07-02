@@ -1,0 +1,31 @@
+.featured-assets ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.featured-assets li {
+  border: 1px solid #dadada;
+}
+
+.featured-assets-thumbnail img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.featured-assets-body {
+  padding: 16px;
+}
+
+.featured-assets-body p {
+  margin: 0 0 8px;
+}
+
+.featured-assets-body p:last-child {
+  margin-bottom: 0;
+}
