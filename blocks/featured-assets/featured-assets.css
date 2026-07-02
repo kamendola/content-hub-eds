@@ -1,6 +1,6 @@
 .featured-assets ul {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 24px;
   margin: 0;
   padding: 0;
@@ -8,7 +8,21 @@
 }
 
 .featured-assets li {
-  border: 1px solid #dadada;
+  overflow: hidden;
+  border-radius: var(--wf-radius-m);
+  background-color: var(--wf-surface);
+  box-shadow: var(--wf-shadow-s);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.featured-assets li:hover {
+  box-shadow: var(--wf-shadow-l);
+  transform: translateY(-2px);
+}
+
+.featured-assets-thumbnail {
+  position: relative;
+  background-color: var(--wf-surface-muted);
 }
 
 .featured-assets-thumbnail img {
@@ -18,14 +32,61 @@
   object-fit: cover;
 }
 
+.featured-assets-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  border-radius: var(--wf-radius-full);
+  box-shadow: var(--wf-shadow-s);
+  background-color: rgb(255 255 255 / 90%);
+  padding: 4px 10px;
+  color: var(--wf-text-primary);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
 .featured-assets-body {
-  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 18px 18px;
 }
 
 .featured-assets-body p {
-  margin: 0 0 8px;
+  margin: 0;
 }
 
-.featured-assets-body p:last-child {
-  margin-bottom: 0;
+.featured-assets-title {
+  color: var(--wf-text-primary);
+  font-weight: 700;
+}
+
+.featured-assets-meta {
+  color: var(--wf-text-secondary);
+  font-size: 0.8rem;
+}
+
+.featured-assets-action-wrapper {
+  margin-top: 12px;
+}
+
+a.featured-assets-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: var(--wf-radius-full);
+  background-color: var(--wf-text-primary);
+  padding: 8px 16px;
+  color: var(--wf-surface);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a.featured-assets-action:hover {
+  background-color: var(--wf-text-secondary);
+  color: var(--wf-surface);
+  text-decoration: none;
 }
